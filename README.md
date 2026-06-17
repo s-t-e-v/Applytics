@@ -49,11 +49,14 @@ npm run preview
 
 The app expects Supabase auth and an `applications` table matching the fields used in `src/hooks/useApplications.ts`.
 
-User settings SQL is available here:
+SQL scripts are provided to set up everything from scratch. Run each one in the Supabase SQL editor — order does not matter:
 
 ```text
+supabase/applications.sql
 supabase/user_settings.sql
 ```
+
+Each file creates the table, RLS policies, and enables Realtime.
 
 Main application statuses:
 
