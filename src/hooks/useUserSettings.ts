@@ -42,7 +42,7 @@ export function useUserSettings() {
       } else if (active && typeof row?.daily_goal === 'number') {
         applyDailyGoal(row.daily_goal);
       }
-
+      if (!active) return;
       channel = supabase
         .channel(`user-settings:${userId}`)
         .on('postgres_changes', {
